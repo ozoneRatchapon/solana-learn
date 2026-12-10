@@ -13,6 +13,10 @@ Everything is generated from YAML and checked in CI: link health, note coverage,
 whether the docs still match the data. Scripts and structure are MIT licensed and
 reusable for any language or ecosystem — see [CONTRIBUTING.md](CONTRIBUTING.md).
 Issues and PRs in English are welcome.
+
+Maintained by [ozone](https://github.com/ozoneRatchapon) (Solana Thailand organizer,
+builder of [BeThere](https://github.com/solana-thailand/BeThere)). Need a Rust or
+Solana system built? [Hire me on Fastwork](https://fastwork.com/user/dwbbwv).
 <!-- /english -->
 
 ---
@@ -217,9 +221,17 @@ CATALOG.md จะแสดงเป็น ~~ขีดฆ่า~~ + เหตุ�
 
 ## Related repos
 
-- [solana-thailand-genesis](../solana-thailand-genesis) — ชุมชน + quest + treasury
-- [solana-thailand-devrel-helper](../solana-thailand-devrel-helper) — SOP งานอีเวนต์ (แนวคิด one-YAML-source-of-truth มาจากตรงนั้น)
-- [solana-starter](../solana-starter), [spl_nft_q2_26](../spl_nft_q2_26) — โค้ดฝึกมือของเดิม
+- [solana-thailand/genesis](https://github.com/solana-thailand/genesis) — ชุมชน + quest + treasury
+- solana-thailand-devrel-helper (private) — SOP งานอีเวนต์ (แนวคิด one-YAML-source-of-truth มาจากตรงนั้น)
+- [solana-starter](https://github.com/ozoneRatchapon/solana-starter-1), [spl_nft](https://github.com/ozoneRatchapon/spl_nft) — โค้ดฝึกมือของเดิม
+
+## ผู้ดูแล
+
+ดูแลโดย [ozone](https://github.com/ozoneRatchapon) ผู้จัด Solana Thailand และผู้สร้าง [BeThere](https://github.com/solana-thailand/BeThere)
+(ระบบมัดจำคืนเงินสำหรับงานฟรี ใช้จริงในงาน RTM)
+
+ถ้าอยากได้ระบบงานอีเวนต์ ย้ายระบบเดิมมาเป็น Rust หรือสร้าง product ด้วย Rust / Solana ตั้งแต่ต้นจนจบ
+→ **[จ้างผ่าน Fastwork](https://fastwork.com/user/dwbbwv)**
 
 ## ต้องมีอะไรบ้าง
 
