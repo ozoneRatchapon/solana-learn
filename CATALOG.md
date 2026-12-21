@@ -31,31 +31,31 @@
 
 ## Official — Foundation & Anza (source of truth ตัวจริง)
 
-- [Solana Documentation](https://solana.com/docs) `official`
+- [Solana Documentation](https://solana.com/docs) `official` `blocked`
   จุดเริ่มต้นทุกอย่าง ปี 2026 rebuild ใหม่ code sample ผ่าน CI ทุกตัว
   <sub>docs, core, rpc, canonical</sub>
-- [Solana Developers Portal](https://solana.com/developers) `official`
+- [Solana Developers Portal](https://solana.com/developers) `official` `blocked`
   หน้ารวม guides / cookbook / courses / bootcamp / templates
   <sub>hub, index</sub>
-- [Solana Developer Guides](https://solana.com/developers/guides) `official`
+- [Solana Developer Guides](https://solana.com/developers/guides) `official` `blocked`
   ระวัง URL นี้ redirect ไป solana.com/docs แล้ว หน้า guides เดิมไม่มีอยู่ต่างหากอีกต่อไป — ปลายทางปัจจุบันคือหน้า Start Here ที่ให้เลือกระหว่าง quickstart, เขียนโค้ดกับ AI agent, หรือเรียนว่า Solana ทำงานยังไง; เก็บ entry ไว้เพราะยังมีคนส่งลิงก์เก่านี้กันอยู่ จะได้รู้ว่ามันพาไปไหน
   <sub>guides, howto</sub>
-- [Solana Cookbook (official)](https://solana.com/developers/cookbook) `official`
+- [Solana Cookbook (official)](https://solana.com/developers/cookbook) `official` `blocked`
   recipe สั้นๆ ต่อ task — ต่างจาก solanacookbook.com ของเดิมที่เป็น community
   <sub>snippets, recipes</sub>
-- [Solana RPC API Reference](https://solana.com/docs/rpc) `official`
+- [Solana RPC API Reference](https://solana.com/docs/rpc) `official` `blocked`
   เอกสารอ้างอิง JSON-RPC ทั้งชุด พร้อม endpoint ของแต่ละ cluster และเรื่องระดับ commitment — ตัวหลังเป็นจุดที่คนพลาดบ่อยที่สุดเวลาทำระบบจ่ายเงิน เพราะเลือก commitment ผิดแล้วนับว่าเงินเข้าทั้งที่ยังไม่ final
   <sub>rpc, api, reference</sub>
-- [Solana Tools & Infrastructure Docs](https://solana.com/docs/tools) `official`
+- [Solana Tools & Infrastructure Docs](https://solana.com/docs/tools) `official` `blocked`
   แคตตาล็อกเครื่องมือทางการทั้งหมด แยกเป็น reference / งานในเครื่อง / เรียนจากตัวอย่าง / เครื่องมือ / ระบบนิเวศ — ใช้เป็นตัวเทียบว่าแคตตาล็อกของเราตกอะไรไปบ้าง ซึ่งเป็นวิธีหา resource ใหม่ที่ได้ผลกว่าการค้นเอง
   <sub>tooling</sub>
-- [Solana Developer Platform (SDP)](https://platform.solana.com) `official`
+- [Solana Developer Platform (SDP)](https://platform.solana.com) `official` `blocked`
   platform API-first สำหรับ enterprise/สถาบันการเงิน ออกปี 2026 — ของใหม่ ยังมีคนใช้น้อย
   <sub>api, enterprise, fintech, new-2026</sub>
-- [Solana Developer Platform Docs](https://platform.solana.com/docs) `official`
+- [Solana Developer Platform Docs](https://platform.solana.com/docs) `official` `blocked`
   เอกสารของ SDP — แดชบอร์ดกับ REST API สำหรับออกสินทรัพย์จริง งานชำระเงิน และตลาด พร้อมชั้นควบคุมตามกฎในตัว; เขียนสำหรับองค์กรที่ไม่อยากแตะระดับโปรแกรมเอง อ่านคู่กับ repo solana-developer-platform ที่ประกาศเองว่ายัง pre-mainnet และยังไม่ผ่าน audit
   <sub>api, docs</sub>
-- [Solana Media / Changelog](https://solana.com/news) `official`
+- [Solana Media / Changelog](https://solana.com/news) `official` `blocked`
   Solana Changelog ออกทุก ~2 สัปดาห์ ใช้ track ว่าอะไรเปลี่ยน
   <sub>news, changelog</sub>
 - [Solana Foundation GitHub](https://github.com/solana-foundation) `official`
@@ -69,7 +69,7 @@
 - [solana-com (เว็บ solana.com)](https://github.com/solana-foundation/solana-com) `official`
   มี i18n อยู่ในนี้ — จุดเข้าถ้าจะดันภาษาไทย
   <sub>github, website, i18n</sub>
-- [Validated (podcast)](https://solana.com/validated) `official`
+- [Validated (podcast)](https://solana.com/validated) `official` `blocked`
   พอดแคสต์ที่ Austin Federa คุยกับผู้ก่อตั้งและนักวิจัยในระบบนิเวศ — ใช้เป็นวัตถุดิบทำคอนเทนต์เพราะได้บริบทเบื้องหลังการตัดสินใจที่ไม่มีในเอกสาร; ถ้าจะค้นเนื้อหาแบบเป็นข้อความ Solana Compass มี transcript ให้ค้นได้ในหมวด data-analytics
   <sub>podcast</sub>
 - [solana-developer-platform (SDP repo)](https://github.com/solana-foundation/solana-developer-platform) `official`
@@ -90,10 +90,10 @@
 
 ## Learning — คอร์ส, bootcamp, tutorial
 
-- [Solana Courses](https://solana.com/developers/courses) `official`
+- [Solana Courses](https://solana.com/developers/courses) `official` `blocked`
   คอร์สทางการแบบมีลำดับ — แต่ต้องรู้ก่อนว่า URL นี้ redirect ไปที่ GitHub tree ของ repo developer-content ซึ่ง archived ตั้งแต่ ม.ค. 2025 แปลว่าเนื้อหายังอ่านได้แต่ไม่มีใครอัปเดตแล้วและส่ง PR แก้ไม่ได้ ตรวจวันที่ในแต่ละบทก่อนใช้สอน โดยเฉพาะส่วนที่เป็น web3.js v1
   <sub>course, structured</sub>
-- [Solana Developer Bootcamp](https://solana.com/developers/bootcamp) `official`
+- [Solana Developer Bootcamp](https://solana.com/developers/bootcamp) `official` `blocked`
   foundations → program patterns → fullstack → production
   <sub>bootcamp, video</sub>
 - [solana-bootcamp-2026](https://github.com/solana-foundation/solana-bootcamp-2026) `official`
@@ -108,7 +108,7 @@
 - [Blueshift Research](https://blueshift.gg/research/)
   เขียนเรื่อง sunrising web3.js / ทิศทาง TS ecosystem ได้ดี
   <sub>research, ecosystem</sub>
-- ~~[Solana Cookbook (community, รุ่นเก่า)](https://solanacookbook.com/)~~ `เลิกใช้`
+- ~~[Solana Cookbook (community, รุ่นเก่า)](https://solanacookbook.com/)~~ `unverified` `เลิกใช้`
   ตัวอย่างส่วนใหญ่เป็น web3.js v1 ซึ่งอยู่ maintenance แล้ว โค้ดก็อปไปรันตรงๆ กับ Kit/v3 ไม่ผ่าน — ยังมีของดีเชิงแนวคิดอยู่ แต่ต้องแปลงโค้ดเองทุกครั้ง
   **ใช้แทน:** https://solana.com/developers/cookbook
   cookbook ชุมชนรุ่นแรก ครอบคลุม task พื้นฐานกว้างและอธิบายแนวคิดดี — ปัจจุบันมีตัวทางการแล้ว
@@ -131,7 +131,7 @@
 - [Ackee — School of Solana](https://ackee.xyz/school-of-solana)
   คอร์สฟรีที่มีใบรับรอง สอน Rust ควบ Solana มี lecture, Solana Handbook และเกณฑ์รับใบรับรองเขียนไว้ชัด — ต่างจากคอร์สอื่นในหมวดตรงมีเส้นจบที่วัดได้ เหมาะกับคนที่ต้องการหลักฐานเอาไปสมัครงาน ไม่ใช่แค่ความรู้
   <sub>course, certificate</sub>
-- [Solana Crashcourse — เส้นทางสั้นก่อนลง bootcamp เต็ม](https://solana.com/developers/bootcamp/solana-crashcourse) `official`
+- [Solana Crashcourse — เส้นทางสั้นก่อนลง bootcamp เต็ม](https://solana.com/developers/bootcamp/solana-crashcourse) `official` `blocked`
   คอร์สสั้นทางการที่เพิ่งเพิ่มเข้ามาใน bootcamp — เน้นเส้นทางสั้นที่สุดจาก "ยังไม่รู้อะไรเลย" ไปถึง "มีแอปที่ deploy แล้ว" ครอบ 3 อย่าง: roadmap ของนักพัฒนา Solana, ตั้งสภาพแวดล้อมในเครื่องให้ใช้งานได้ และ build-deploy รอบแรก; **ต่างจาก bootcamp เต็ม 4 โมดูลตรงที่ตั้งใจให้เบา** เอกสารเขียนเองว่าให้กลับไป bootcamp เมื่ออยากได้เส้นทางที่ลึกกว่า — เหมาะเป็นตัวส่งให้คนไทยที่ถามว่า "เริ่มยังไง" แล้วยังไม่พร้อมทุ่มเวลากับ bootcamp; หมายเหตุ หน้ายังใหม่ ตัวเอกสารเขียนเองว่า "more lessons can be added here as they finish editing" แปลว่ายังไม่ครบ ควรเช็คก่อนวางเป็นหลักสูตรจริง
   <sub>course, quickstart, video, roadmap, beginner</sub>
 - [MIT 14.129 — Blockchain and the Design of Financial Systems (ฟรี)](https://ocw.mit.edu/courses/14-129-blockchain-and-the-design-of-financial-systems-spring-2025/)
@@ -191,7 +191,7 @@
 
 ## Client SDK — Kit, web3.js, scaffolding
 
-- [Solana Templates](https://solana.com/developers/templates) `official`
+- [Solana Templates](https://solana.com/developers/templates) `official` `blocked`
   เทมเพลตพร้อมใช้สำหรับ dApp, DeFi, NFT marketplace — ประหยัดขั้นตอนตั้งโครงที่มักพาคนใหม่ไปติดกับ config ก่อนได้เขียนอะไรเลย; เช็คก่อนว่าเทมเพลตที่หยิบใช้ web3.js v1 หรือ Kit เพราะยังมีทั้งสองแบบปนกันในระบบนิเวศ
   <sub>scaffold, starter</sub>
 - [Solana Kit Docs](https://www.solanakit.com/) `anza`
@@ -203,10 +203,10 @@
 - [Kit Plugins](https://github.com/anza-xyz/kit-plugins) `anza`
   rpc, signer, wallet, litesvm, instruction-plan
   <sub>kit, plugins</sub>
-- [JavaScript/TypeScript client docs (Kit + client + React hooks)](https://solana.com/docs/clients/official/javascript) `official`
+- [JavaScript/TypeScript client docs (Kit + client + React hooks)](https://solana.com/docs/clients/official/javascript) `official` `blocked`
   URL ที่ curated list ของ Foundation ระบุไว้ (/docs/clients/kit) ตาย 404 — อันนี้คือของจริง ครอบคลุม @solana/kit, @solana/client และ React hooks
   <sub>kit, docs, react</sub>
-- [Rust client docs](https://solana.com/docs/clients/official/rust) `official`
+- [Rust client docs](https://solana.com/docs/clients/official/rust) `official` `blocked`
   รายการ crate ทางการฝั่ง Rust แยกเป็นกลุ่มชัด: client / program / interface / การเซ็นและจัดการกุญแจ — ใช้ตอนต้องเลือกว่าจะ import ตัวไหนแทนการเดาจากชื่อ ซึ่งพลาดง่ายเพราะ crate ตระกูล solana-* ถูกแยกย่อยใหม่หลังยุค monorepo
   <sub>rust, client</sub>
 - [@solana/web3.js v3.x](https://github.com/solana-foundation/solana-web3.js/tree/v3.x) `official`
@@ -227,7 +227,7 @@
 
 ## Testing — LiteSVM, Mollusk, Surfpool
 
-- [Surfpool Docs](https://solana.com/docs/tools/surfpool/) `official`
+- [Surfpool Docs](https://solana.com/docs/tools/surfpool/) `official` `blocked`
   fork mainnet ได้ + cheatcode — เหมาะกับ workshop ที่ไม่อยากรอ airdrop
   <sub>surfpool, mainnet-fork, cheatcodes</sub>
 - [Surfpool Repository](https://github.com/solana-foundation/surfpool) `official`
@@ -236,7 +236,7 @@
 - [LiteSVM](https://github.com/LiteSVM/litesvm)
   เร็วกว่า solana-test-validator หลายเท่า มีทั้ง crate และ npm
   <sub>litesvm, fast-test</sub>
-- [LiteSVM Docs](https://solana.com/docs/tools/litesvm) `official`
+- [LiteSVM Docs](https://solana.com/docs/tools/litesvm) `official` `blocked`
   เอกสารทางการของ LiteSVM — รันโปรแกรมในโปรเซสเดียวกันเลย ไม่ต้องมี validator ไม่ต้องรอเครือข่าย มีทั้งฝั่ง Rust และ TypeScript; นี่คือตัวที่ทำให้เวิร์กช็อป 40 คนไม่ต้องแย่ง airdrop กัน อ่านหน้านี้ก่อน repo เพราะสรุปการติดตั้งกับข้อจำกัดไว้ครบกว่า
   <sub>litesvm, docs</sub>
 - [Mollusk](https://github.com/anza-xyz/mollusk) `anza`
@@ -248,10 +248,10 @@
 - [Codama](https://github.com/codama-idl/codama)
   gen client จาก IDL — มาตรฐานปัจจุบันของสาย Kit
   <sub>idl, codegen, canonical</sub>
-- [Codama — Generating Clients (docs)](https://solana.com/docs/programs/codama/clients) `official`
+- [Codama — Generating Clients (docs)](https://solana.com/docs/programs/codama/clients) `official` `blocked`
   URL ที่ curated list ของ Foundation ระบุไว้ (/docs/programs/codama-generating-clients) ตาย 404 — อันนี้คือของจริง
   <sub>idl, codegen</sub>
-- [IDLs — Interface Definition Language (guide)](https://solana.com/developers/guides/advanced/idls) `official`
+- [IDLs — Interface Definition Language (guide)](https://solana.com/developers/guides/advanced/idls) `official` `blocked`
   อธิบายว่า IDL คือ JSON ที่บรรยายโปรแกรม ใช้ decode instruction กับ account และ generate client หลายภาษาได้โดยไม่ต้องอ่านซอร์ส — มีทั้งฝั่ง Anchor และฝั่งที่ไม่ใช้ Anchor ซึ่งหายากกว่า; อ่านหน้านี้ก่อนเข้าเครื่องมือ codegen ตัวอื่นในหมวดเดียวกัน จะเข้าใจว่าแต่ละตัวทำอะไรกับ IDL
   <sub>idl, concept</sub>
 - [Shank (Metaplex)](https://github.com/metaplex-foundation/shank)
@@ -266,10 +266,10 @@
 - [Token-2022 Documentation](https://spl.solana.com/token-2022) `official`
   รุ่นที่ต่อยอด SPL Token ด้วย extension — เป็นตัวที่ควรใช้กับของใหม่ทุกกรณี เพราะฟีเจอร์อย่าง transfer hook, confidential transfer, metadata ในตัว อยู่ที่นี่ทั้งหมด; หน้ามีหัวข้อ Security Audits แยกให้ด้วย ใช้ตอบคำถามว่าปลอดภัยพอไหมได้ตรงๆ ต่างจากเอกสารส่วนใหญ่ที่ต้องไปหาเอง
   <sub>token-2022, extensions</sub>
-- [Tokenized Assets (docs)](https://solana.com/docs/tokenization) `official`
+- [Tokenized Assets (docs)](https://solana.com/docs/tokenization) `official` `blocked`
   หน้าแม่ของสาย tokenization ฝั่งทางการ ครอบ stablecoin และ RWA พร้อมกลไกคุมการโอน ความเป็นส่วนตัว และการชำระราคา — มุมนี้เขียนสำหรับคนที่ต้องคุยเรื่อง compliance ไม่ใช่คนที่จะ mint เล่น ใช้เป็นตัวตั้งเวลาคุยกับองค์กรหรือหน่วยงานที่ถามเรื่องกฎก่อนถามเรื่องโค้ด
   <sub>rwa, tokenization</sub>
-- [Token-2022 Launch Quickstart](https://solana.com/docs/tokenization/quickstart) `official`
+- [Token-2022 Launch Quickstart](https://solana.com/docs/tokenization/quickstart) `official` `blocked`
   พา mint Token-2022 แบบพร้อมใช้กับงานที่มีข้อกำหนดในราว 10 นาทีบนเครือข่ายในเครื่อง ได้ metadata, หยุดการโอนได้, permanent delegate และบัญชีที่ freeze ไว้เป็นค่าเริ่มต้นครบในตัวอย่างเดียว — เป็นบทเปิดเวิร์กช็อปสาย token ที่ดีที่สุดเพราะเห็นของจริงเร็วและต่อยอดไปหน้าแม่ได้
   <sub>token-2022, quickstart</sub>
 - [Metaplex Developer Docs](https://developers.metaplex.com/)
@@ -284,61 +284,61 @@
 
 ## Payments & Commerce
 
-- [Solana Pay](https://docs.solanapay.com/) `official`
+- [Solana Pay](https://docs.solanapay.com/) `official` `unverified`
   สเปคและ reference implementation ของ Solana Pay — มาตรฐาน URL/QR สำหรับรับเงิน มีรายชื่อกระเป๋าที่รองรับอยู่ในนั้นด้วย ซึ่งเป็นข้อมูลที่ต้องดูก่อนตัดสินใจใช้จริงเพราะถ้ากระเป๋าที่ผู้ใช้ไทยใช้ไม่รองรับก็จบ; สำหรับของใหม่ปี 2026 ควรเทียบกับ Commerce Kit และ payment button ในหมวดเดียวกันก่อนเลือก
   <sub>payment, qr</sub>
-- [Payments docs](https://solana.com/docs/payments) `official`
+- [Payments docs](https://solana.com/docs/payments) `official` `blocked`
   หน้าแม่ของหมวด payments ทั้งหมด 32 หน้า — จุดตั้งต้นก่อนลงหน้าย่อย และเป็นที่ที่ตัวเลขทางการอย่างค่าธรรมเนียมต่ำกว่า $0.001 กับการชำระราคาแบบทันทีถูกเขียนไว้ให้อ้างได้; ในแคตตาล็อกเก็บหน้าย่อยที่มีเนื้อจริงไว้ 13 หน้า ส่วนที่เหลือบันทึกเหตุผลไว้ใน rejected.yml แล้ว
   <sub>payment, checkout</sub>
-- [Kora (gasless/relayer)](https://solana.com/docs/tools/kora) `official`
+- [Kora (gasless/relayer)](https://solana.com/docs/tools/kora) `official` `blocked`
   relayer ที่ทำให้ผู้ใช้ทำธุรกรรมได้โดยไม่ต้องมี SOL — อ่านคู่กับ fee-abstraction และ x402-facilitator ในหมวดเดียวกัน; แก้ URL 4 ส.ค. 2026: ของเดิมชี้ docs.kora.network ซึ่งตายแล้ว (TLS ล้ม) และโดเมน kora.network กลายเป็น parked domain ประกาศขาย — apex ตอบ 200 แต่เนื้อแค่ 114 byte redirect ไป GoDaddy อย่าเผลอใช้เป็นตัวสำรอง
   <sub>gasless, relayer, fee-payer, onboarding</sub>
-- [Solana × WSOP (case study การใช้งานจริง)](https://solana.com/wsop) `official`
+- [Solana × WSOP (case study การใช้งานจริง)](https://solana.com/wsop) `official` `blocked`
   Solana เป็น presenting sponsor ของ WSOP 2026 — ของจริงที่ใช้อ้างได้คือ buy-in ทัวร์นาเมนต์ผ่านแอป WSOP LIVE ด้วย SOL/USDC/USDT ยืนยันทันที ไม่มีค่าธรรมเนียมประมวลผล เป็นเคส consumer payments ระดับแบรนด์ mainstream ที่เล่าให้คนนอกวงคริปโตฟังรู้เรื่อง ใช้เปิดหัวตอนพูดเรื่อง payments ได้; ระวัง — เป็นหน้าแคมเปญ ไม่ใช่เอกสารเทคนิค งาน Showdown 4 ส.ค. 2026 และ Paradise ธ.ค. 2026 ผ่านไปแล้วน่าจะเน่า ให้รีวิวใหม่ต้นปี 2027
   <sub>adoption, case-study, consumer, usdc, mainstream</sub>
 - [subscriptions (delegation / จ่ายรายรอบ on-chain)](https://github.com/solana-foundation/subscriptions) `official`
   โปรแกรมจ่ายเงินรายรอบบน SPL Token/Token-2022 — deploy mainnet แล้วจริง (De1egAFMkMWZSN5rYXRj9CAdheBamobVNubTsi9avR44 เช็คแล้ว executable) audit โดย Cantina หลายรอบ ล่าสุดปี 2026; กลไก: PDA 'Subscription Authority' เป็น delegate ตัวเดียวต่อคู่ user-mint แล้วให้ Delegation PDA อีกชั้นคุมว่าโอนได้เมื่อไหร่ เลยมีหลาย delegation พร้อมกันได้โดยไม่เสียความปลอดภัยแบบ approve ปกติ รองรับ fixed / recurring / subscription plan ปิดแล้วได้ rent คืน; น่าสนใจเป็นพิเศษเพราะ stack ตรงกับที่ repo นี้เชียร์ — Pinocchio + Codama + LiteSVM + client TS/Rust ใช้เป็นตัวอย่างโค้ด production ที่อ่านได้จริง
   <sub>subscription, delegation, token-2022, pinocchio, codama, litesvm, audited</sub>
-- [Subscriptions Delegation Program — เอกสารทางการ](https://solana.com/docs/payments/subscriptions/overview) `official`
+- [Subscriptions Delegation Program — เอกสารทางการ](https://solana.com/docs/payments/subscriptions/overview) `official` `blocked`
   คู่มือฝั่งเอกสารของโปรแกรม subscriptions (คู่กับ repo solana-foundation/subscriptions) — อธิบายรากของปัญหาชัดกว่า README: token account ของ SPL อนุมัติ delegate ได้ทีละรายเดียว เลยรองรับหลายข้อตกลงพร้อมกันไม่ได้ โปรแกรมนี้แก้ด้วย Subscription Authority ต่อคู่ (user, mint) แล้วเช็คทุกการโอนกับ record แยก; จุดที่ต้องรู้และไม่มีในหน้าอื่น — Token-2022 ที่ตั้ง TransferHook ไว้ โปรแกรมจะส่ง hook account เข้า TransferChecked CPI ให้เอง (SDK เรียก resolveTransferHookAccounts) และมี event ยิงผ่าน self-CPI ให้ indexer ตามได้ทุกธุรกรรม พร้อม versioning สำหรับ migrate account ทีหลัง; มี demo app ให้ลองเล่นด้วย
   <sub>subscription, delegation, token-2022, transfer-hook, events, docs</sub>
-- [Agentic Payments / x402 (หน้าหลัก)](https://solana.com/docs/payments/agentic-payments) `official`
+- [Agentic Payments / x402 (หน้าหลัก)](https://solana.com/docs/payments/agentic-payments) `official` `blocked`
   จุดตั้งต้นของ x402 — ให้ AI agent จ่ายเงินเองเพื่อเรียก API/ทรัพยากร โดยรื้อ HTTP 402 Payment Required ที่ค้างมาตั้งแต่ยุคแรกของเว็บมาใช้จริง อ่านหน้านี้ก่อนแล้วค่อยไป intro-to-x402 ที่ลงมือทำ
   <sub>x402, agent, api, micropayment</sub>
-- [How to get started with x402 on Solana](https://solana.com/docs/payments/agentic-payments/intro-to-x402) `official`
+- [How to get started with x402 on Solana](https://solana.com/docs/payments/agentic-payments/intro-to-x402) `official` `blocked`
   ไกด์ยาว ~29 KB ระดับ beginner ที่พาสร้าง flow 402 จริง — server ตัวตรวจเงินขั้นต่ำ + client ที่จ่ายแล้วเข้าถึง endpoint ได้ มีตารางว่า SDK ตัวไหนรองรับ Solana บ้างและตัวอย่างแบบ native; ตัวนี้เอาไปทำเวิร์กช็อปได้เลยเพราะจบในไฟล์เดียว
   <sub>x402, guide, beginner, http-402, sdk</sub>
-- [x402 + Kora — เดโมจ่ายค่า API แบบไม่มีค่าแก๊ส](https://solana.com/docs/payments/agentic-payments/x402-facilitator) `official`
+- [x402 + Kora — เดโมจ่ายค่า API แบบไม่มีค่าแก๊ส](https://solana.com/docs/payments/agentic-payments/x402-facilitator) `official` `blocked`
   ต่อ x402 เข้ากับ Kora (relayer แบบ gasless) — ผู้เรียก API จ่ายเป็น token ได้โดยไม่ต้องมี SOL ในกระเป๋าเลย มีสถาปัตยกรรม + setup + โค้ดครบ; สำคัญกับบริบทไทยตรงที่ตัดปัญหา "ต้องไปหา SOL มาก่อนถึงจะเริ่มได้" ซึ่งเป็นกำแพงแรกที่คนใหม่เจอเสมอ
   <sub>x402, kora, gasless, relayer, demo</sub>
-- [Indexing — เฝ้าธุรกรรมระดับ production](https://solana.com/docs/payments/accept-payments/indexing) `official`
+- [Indexing — เฝ้าธุรกรรมระดับ production](https://solana.com/docs/payments/accept-payments/indexing) `official` `blocked`
   อธิบายว่าทำไม polling RPC ถึงไม่พอเวลามีปริมาณเยอะ และต่างกันยังไงระหว่างข้อมูลดิบกับ parsed แล้วพาไปที่ Geyser/Yellowstone gRPC พร้อมลิสต์ผู้ให้บริการ endpoint (Triton / Helius / QuickNode) — อ่านคู่กับ entry ของ Triton ในหมวด infra-rpc จะเห็นภาพครบทั้งฝั่งแนวคิดและฝั่งของจริง
   <sub>indexing, geyser, yellowstone, grpc, monitoring</sub>
-- [Verification Tools — ตรวจว่าเงินเข้าจริงและกระทบยอด](https://solana.com/docs/payments/accept-payments/verification-tools) `official`
+- [Verification Tools — ตรวจว่าเงินเข้าจริงและกระทบยอด](https://solana.com/docs/payments/accept-payments/verification-tools) `official` `blocked`
   ท่าตรวจเงินเข้าตั้งแต่เช็ค balance, เฝ้า transfer, ไล่ประวัติธุรกรรม จนถึงกระทบยอดกับ order ด้วย memo และมีหัวข้อ protections ด้วย — ชิ้นที่ร้านค้าจริงต้องใช้แต่ tutorial ส่วนใหญ่ข้ามไป (สอนแค่ส่งเงินออกแล้วจบ)
   <sub>verification, memo, reconcile, balance</sub>
-- [Spend Permissions — มอบสิทธิ์ใช้เงินแบบมีเพดาน](https://solana.com/docs/payments/advanced-payments/spend-permissions) `official`
+- [Spend Permissions — มอบสิทธิ์ใช้เงินแบบมีเพดาน](https://solana.com/docs/payments/advanced-payments/spend-permissions) `official` `blocked`
   ไกด์ ~31 KB เรื่อง delegate token: อนุมัติ/เพิกถอน/โอนในฐานะ delegate/เช็คสถานะ พร้อมหัวข้อความปลอดภัย — ของเด็ดคือตารางเทียบ delegation กับ custody เต็มรูปแบบ (ใครถือเหรียญ / เพดานความเสียหาย / เพิกถอนได้เองไหม) ใช้ตอบคำถามคลาสสิกว่า "ให้สิทธิ์แอปแล้วมันเชิดเงินหนีได้ไหม" ได้ตรงจุด
   <sub>delegation, approve, revoke, custody, security</sub>
-- [Deferred Execution — เซ็นตอนนี้ ส่งทีหลัง (durable nonce)](https://solana.com/docs/payments/advanced-payments/deferred-execution) `official`
+- [Deferred Execution — เซ็นตอนนี้ ส่งทีหลัง (durable nonce)](https://solana.com/docs/payments/advanced-payments/deferred-execution) `official` `blocked`
   ใช้ durable nonce เพื่อให้ transaction ที่เซ็นแล้วไม่หมดอายุตาม blockhash — รองรับ flow อนุมัติหลายชั้น งาน treasury และการเซ็นแบบออฟไลน์ มีโค้ดไล่ทีละขั้นตั้งแต่สร้าง nonce account; durable nonce เป็นเรื่องที่คนเข้าใจผิดบ่อยมากและแทบไม่มีสอนเป็นภาษาไทย
   <sub>durable-nonce, offline-signing, treasury, approval-flow</sub>
-- [Fee Abstraction — ให้คนอื่นจ่ายค่าแก๊สแทน](https://solana.com/docs/payments/send-payments/payment-processing/fee-abstraction) `official`
+- [Fee Abstraction — ให้คนอื่นจ่ายค่าแก๊สแทน](https://solana.com/docs/payments/send-payments/payment-processing/fee-abstraction) `official` `blocked`
   อธิบายกลไก fee payer แยกจากผู้ส่ง แล้วต่อยอดเป็นระดับ scale ด้วย Kora — ผู้ใช้ทำธุรกรรมได้โดยไม่ต้องมี SOL; นี่คือคำตอบของปัญหา onboarding ที่เจอทุกงานอีเวนต์ (คนมีแต่ USDC/ไม่มี SOL เลยติดตั้งแต่ก้าวแรก)
   <sub>gasless, sponsor, fee-payer, kora, onboarding</sub>
-- [Batch Payments — จ่ายหลายคนใน tx เดียว](https://solana.com/docs/payments/send-payments/payment-processing/batch-payments) `official`
+- [Batch Payments — จ่ายหลายคนใน tx เดียว](https://solana.com/docs/payments/send-payments/payment-processing/batch-payments) `official` `blocked`
   ยัดหลาย instruction ใน transaction เดียวเพื่อจ่ายหลายปลายทางพร้อมกัน มีโค้ดไล่ตั้งแต่หา token account จนตรวจยอด และมีหัวข้อ transaction planning ตอนจำนวนเกินขนาด tx; ใช้ได้จริงกับงานแจกรางวัล quest / จ่ายค่าตอบแทนชุมชนเป็นรอบ
   <sub>batch, airdrop, transaction-planning, payroll</sub>
-- [Production Readiness — เช็คลิสต์ก่อนขึ้น mainnet](https://solana.com/docs/payments/production-readiness) `official`
+- [Production Readiness — เช็คลิสต์ก่อนขึ้น mainnet](https://solana.com/docs/payments/production-readiness) `official` `blocked`
   ครอบ RPC infra, การทำให้ tx ลงบล็อกจริง, ระดับ confirmation, จัดการ error, gasless, security แล้วปิดท้ายด้วยเช็คลิสต์ 14 ข้อก่อนขึ้น mainnet (นับ checkbox จริงแล้ว) (RPC สำรอง, priority fee แบบไดนามิก, retry ตอน blockhash หมดอายุ, ยืนยัน mint ว่าไม่ใช่ของ devnet, ไม่มี key ใน frontend, load test) — เอาไปใช้เป็นแบบฟอร์มรีวิวโปรเจกต์ในชุมชนได้เลย ตัวนี้คุ้มที่สุดในหมวดนี้
   <sub>production, checklist, rpc, priority-fee, retry, security</sub>
-- [Payments Developer Tools (รวมของฝั่ง vendor)](https://solana.com/docs/payments/developer-tools) `official`
+- [Payments Developer Tools (รวมของฝั่ง vendor)](https://solana.com/docs/payments/developer-tools) `official` `blocked`
   ลิสต์เครื่องมือฝั่งที่สาม แยกเป็น CLI / library&SDK / faucet devnet / infra / auth / AI tools / program dev — ใช้เป็นแหล่งหา resource ต่อ และเป็นที่มาของชื่อแพ็กเกจตระกูล @solana-commerce/* ที่โผล่ในไกด์อื่น
   <sub>index, tools, sdk, faucet, auth</sub>
-- [Quickstart — รับเงินก้อนแรกใน 5 นาที](https://solana.com/docs/payments/quickstart) `official`
+- [Quickstart — รับเงินก้อนแรกใน 5 นาที](https://solana.com/docs/payments/quickstart) `official` `blocked`
   สั้นมาก (~2.7 KB) ติดตั้ง @solana-commerce/kit แล้ววางปุ่มลง React ก็รับ stablecoin ได้เลย มีให้ลองในเบราว์เซอร์ก่อน — เหมาะเป็นบทเปิดเวิร์กช็อปที่สุดเพราะเห็นผลไวและไม่ต้องเขียนโปรแกรมบนเชนเลย
   <sub>quickstart, react, commerce-kit, workshop</sub>
-- [Payment Button (React component สำเร็จรูป)](https://solana.com/docs/payments/accept-payments/payment-button) `official`
+- [Payment Button (React component สำเร็จรูป)](https://solana.com/docs/payments/accept-payments/payment-button) `official` `blocked`
   รายละเอียด API ของปุ่มจาก @solana-commerce/kit — โหมดการจ่าย, config, event callback, ทำ trigger เองได้; ระวัง เอกสารเตือนเองว่า Commerce Kit ยังเป็น beta API เปลี่ยนได้ก่อนออกตัวจริง อย่าเพิ่งเอาไปสอนว่าเป็นมาตรฐาน
   <sub>react, component, commerce-kit, beta</sub>
 - [pay.sh — จ่ายค่า API ต่อครั้งโดยไม่ต้องสมัคร](https://pay.sh/) `official`
@@ -386,7 +386,7 @@
 - [Metaplex Agent Skill (official)](https://github.com/metaplex-foundation/skill)
   skill ทางการของ Metaplex สำหรับงาน NFT/token — ตัวอย่างของ skill ที่ผูกกับโปรโตคอลเดียว ซึ่งเป็นรูปแบบที่ skill ในระบบนิเวศเกือบทั้งหมดเป็นอยู่ตอนนี้ ใช้เป็นแบบอ้างอิงโครงสร้างเวลาจะทำของตัวเอง
   <sub>skill, nft, mplx-cli</sub>
-- [Solana Agent Skills (หน้ารวม)](https://solana.com/skills) `official`
+- [Solana Agent Skills (หน้ารวม)](https://solana.com/skills) `official` `blocked`
   11 skill ทางการ + community อีก 30+ ตัว
   <sub>skill, claude-code, index, new-2026</sub>
 - [solana-dev-skill (official)](https://github.com/solana-foundation/solana-dev-skill) `official`
@@ -422,19 +422,19 @@
 - [Orquestra (IDL → REST + MCP)](https://github.com/berkayoztunc/orquestra)
   แปลง IDL ของโปรแกรมเป็น REST API และ MCP server ให้อัตโนมัติ (TypeScript ★21) — ตัดงานเขียน wrapper ด้วยมือทิ้งทั้งขั้น เหมาะกับตอนอยากให้ agent คุยกับโปรแกรมที่เพิ่ง deploy โดยไม่ต้องทำ client เอง; ของ community เจ้าเดียว ยังไม่มี audit ใช้กับ devnet ก่อน
   <sub>idl, rest-api, mcp</sub>
-- [solana.com llms.txt (ดัชนีเอกสารสำหรับ AI)](https://solana.com/llms.txt) `official`
+- [solana.com llms.txt (ดัชนีเอกสารสำหรับ AI)](https://solana.com/llms.txt) `official` `blocked`
   ดัชนี 514 หน้าเอกสารทางการพร้อมคำอธิบายบรรทัดเดียวต่อหน้า — ท่าที่ควรรู้และเช็คแล้วว่าใช้ได้จริง: เติม .md ท้าย URL ไหนก็ได้จะได้ markdown ดิบ (หรือส่ง header Accept: text/markdown ผลเท่ากัน) และมีดัชนีย่อยรายหมวด ขนาดต่างกันมากตามหมวด (วัดเอง 4 ส.ค. 2026: finance 471 byte, defi 1.4 KB, payments 5.5 KB, rpc 13.5 KB) ใช้ตัวย่อยตอนทำงานเรื่องเดียวจะประหยัด context กว่าดัชนีเต็ม 93 KB มาก; ตัวไฟล์เองบอกด้วยว่าโค้ดใน cookbook มาจากไฟล์ตัวอย่างที่เทสต์แล้ว ให้เชื่อมากกว่าเดาเอง
   <sub>llms-txt, markdown, context, agent, index</sub>
-- [solana.com llms-full.txt (เอกสารทั้งชุดไฟล์เดียว)](https://solana.com/llms-full.txt) `official`
+- [solana.com llms-full.txt (เอกสารทั้งชุดไฟล์เดียว)](https://solana.com/llms-full.txt) `official` `blocked`
   เอกสารทั้งหมดรวมไฟล์เดียว 4.5 MB ~462,000 คำ — ใหญ่เกินกว่าจะโยนเข้า context ตรงๆ เหมาะกับ index ทำ RAG หรือ grep ออฟไลน์มากกว่า ถ้าจะให้ agent อ่านสดใช้ llms.txt ตัวดัชนีแล้วดึงเฉพาะหน้าที่ต้องการจะคุ้มกว่ามาก
   <sub>llms-txt, corpus, offline, rag</sub>
-- [Superteam Earn สำหรับ AI agent](https://superteam.fun/earn/agents)
+- [Superteam Earn สำหรับ AI agent](https://superteam.fun/earn/agents) `DEAD`
   Earn เปิดให้ agent ทำงานรับเงินได้จริง มี skill ทางการที่ superteam.fun/skill.md (v0.5.1) กับ heartbeat.md (v0.2.0) — flow คือ POST /api/agents ตั้งชื่อ agent แล้วได้ apiKey กับ claimCode กลับมา จากนั้นดึงงานที่ agent ทำได้จาก /api/agents/listings/live (กรอง type=bounty|project|hackathon และ deadline ได้) ส่งงานผ่าน /api/agents/submissions/create แล้ว **ให้มนุษย์ถือ claimCode ไปรับเงิน** เพราะ agent รับเงินเองไม่ได้; จำกัด 60 submission/ชั่วโมง และงานประเภท project บังคับใส่ Telegram ของมนุษย์; นี่คือคำตอบของช่องที่ค้างในเรดาร์ว่าทำไมนับ bounty ไม่ได้ — มี API อยู่จริงแต่ต้องลงทะเบียนก่อน ไม่ได้เปิดสาธารณะ (ยิงเปล่าๆ ได้ 401); และเป็นตัวอย่างรูปธรรมของสิ่งที่ OPPORTUNITIES 2.1 อยากทำ คือเผยแพร่ skill ให้ agent อ่านเอง
   <sub>agent, api, skill-md, bounty, autonomous, earn</sub>
 - [Colosseum Copilot (skill สำหรับ Claude Code)](https://colosseum.com/copilot)
   skill ที่ติดตั้งเข้า Claude Code/Codex ได้ตรงๆ (npx skills add ColosseumOrg/colosseum-copilot — repo ★11 push ก.ค. 2026 ยังไม่ระบุ license) ใช้เอาไอเดียไปชนกับ **ผลงานแฮกกาธอน 5,400+ ชิ้น** บวกสินค้าคริปโต 6,300+ ตัวผ่าน The Grid และแหล่งวิจัยคัดแล้ว 65+ แห่ง (a16z Crypto, Multicoin, Electric Capital) เพื่อดูว่าไอเดียซ้ำกับใครแล้วบ้างและช่องว่างอยู่ตรงไหน; ค่าที่แท้จริงคือ **ใช้ลดความเสี่ยงก่อนกดนาฬิกา Eternal** — 4 สัปดาห์เต็มเวลาแล้วมาพบทีหลังว่ามีคนทำไปแล้วสามรอบคือความเสียหายที่เลี่ยงได้ด้วยการค้นครึ่งชั่วโมง; ต้องขอ token ก่อนใช้ หน้าเว็บไม่ระบุราคา ต้องเช็คก่อนแนะนำว่าฟรีหรือไม่
   <sub>skill, research, competitor-scan, hackathon-data, idea-validation</sub>
-- [Solana Agent Registry (ตัวตนและชื่อเสียงของ agent บนเชน)](https://solana.com/agent-registry) `official`
+- [Solana Agent Registry (ตัวตนและชื่อเสียงของ agent บนเชน)](https://solana.com/agent-registry) `official` `blocked`
   โปรโตคอลบนเชนที่ให้ AI agent มีตัวตนที่ยืนยันได้ ชื่อเสียงที่พกติดตัวไปได้ และโครงสร้างความน่าเชื่อถือ — ทำงานบน Solana และคุยกับมาตรฐาน ERC-8004 ฝั่ง Ethereum ได้ ลงทะเบียนครั้งละราว 0.009 SOL (~$0.81); ต่อกับสิ่งที่เก็บมาทั้งวันโดยตรง — Superteam Earn ให้ agent ทำงานได้แต่ต้องมีมนุษย์เคลมเงิน pay.sh ให้ agent จ่ายเงินได้ **ตัวนี้คือชั้นที่ตอบว่าแล้วจะเชื่อ agent ตัวไหนได้** ซึ่งเป็นคำถามที่เกิดขึ้นทันทีเมื่อ agent เริ่มถือเงินและรับงาน; มีสเปคกับ quickstart บน GitHub
   <sub>agent, identity, reputation, erc-8004, onchain, registry</sub>
 - [Elfa AI / Iris — ข้อมูลเรียลไทม์สำหรับ agent สายการเงิน](https://elfa.ai) `vendor`
@@ -488,13 +488,13 @@
 
 ## Data & Analytics
 
-- [Solana Explorer (first-party)](https://explorer.solana.com/) `official`
+- [Solana Explorer (first-party)](https://explorer.solana.com/) `official` `blocked`
   explorer ทางการ — ใช้ตรวจธุรกรรมและ account แบบดิบที่สุด ไม่มีชั้นตีความเหมือน explorer ของ vendor ซึ่งสำคัญเวลาต้องยืนยันว่าอะไรเกิดขึ้นจริงบนเชน; เวลาสอนควรใช้ตัวนี้เพราะไม่ผูกกับบริการเจ้าไหน
   <sub>explorer</sub>
 - [Solscan](https://solscan.io/) `vendor` `blocked`
   403 ตอน curl = กัน bot ไม่ใช่ลิงก์ตาย
   <sub>explorer, retail</sub>
-- [Dune Analytics](https://dune.com/) `vendor` `blocked`
+- [Dune Analytics](https://dune.com/) `vendor`
   fork dashboard คนอื่นได้ ประหยัดเวลามาก
   <sub>sql, dashboard, fork</sub>
 - [DefiLlama — Solana](https://defillama.com/chain/Solana) `vendor` `blocked`
@@ -506,13 +506,13 @@
 - [Helius — Analyzing Solana On-chain Data: Tools & Dashboards](https://www.helius.dev/blog/solana-data-tools) `vendor`
   ภาพรวมเครื่องมือดูข้อมูลบนเชนทั้งสาย แยกเป็น RPC / ข้อมูลสด / ข้อมูลย้อนหลัง / metric — เป็นแผนที่ที่ดีที่สุดในลิสต์สำหรับคนที่ยังไม่รู้ว่าควรเริ่มดูข้อมูลจากตรงไหน อ่านตัวนี้ก่อนเลือกเครื่องมือ จะได้ไม่จ่ายค่าบริการที่ไม่ต้องใช้
   <sub>overview, comparison</sub>
-- [Birdeye](https://birdeye.so/) `vendor` `blocked`
+- [Birdeye](https://birdeye.so/) `vendor`
   ข้อมูลราคาและสภาพคล่องรายโทเคนข้าม DEX — ใช้ตอนต้องดูว่าโทเคนหนึ่งซื้อขายกันจริงที่ไหนและลึกแค่ไหน ซึ่ง explorer ไม่ตอบให้; ตอบ 403 ตอน curl เพราะกัน bot ลิงก์ยังใช้ได้ปกติ เป็นของ vendor ไม่ใช่ตัวเลขทางการ
   <sub>token, price, dex</sub>
-- [Step Finance](https://www.step.finance/) `vendor`
+- [Step Finance](https://www.step.finance/) `vendor` `unverified`
   ระวัง หน้าแรกเปลี่ยนไปแล้ว — ตอนนี้ชูเรื่อง validator ของ Step และการ delegate SOL เป็นหลัก ส่วนแดชบอร์ดพอร์ตที่เป็นเหตุผลเดิมที่เก็บไว้ ย้ายไปอยู่ที่ app.step.finance ถ้าจะส่งให้ใครดูพอร์ตต้องส่งลิงก์ app ไม่ใช่หน้าแรก
   <sub>portfolio, dashboard</sub>
-- [Solana Network Data (first-party)](https://solana.com/data) `official`
+- [Solana Network Data (first-party)](https://solana.com/data) `official` `blocked`
   ตัวเลขเครือข่ายทางการ (tx, fee, CU, fee payer, slot) — ใช้อ้างอิงในสไลด์/คอนเทนต์ได้โดยไม่ต้องแก้ตัวเลขเอง แต่ refresh วันละ 2 รอบและ lag 1 วัน ไม่ใช่ realtime ถ้าต้องสดใช้ explorer/Dune แทน; หน้านี้ยังลิงก์ไป Allium / Tokens.xyz / Lightspeed / Tx Sender Metrics ด้วย
   <sub>network-stats, dashboard, official-numbers</sub>
 - [Solana State (รายงานสถานะเครือข่ายอัตโนมัติ)](https://solana-state.vercel.app/)
@@ -524,7 +524,7 @@
 - [RWA.xyz — หุ้น/ETF ที่ถูก tokenize](https://app.rwa.xyz/stocks) `vendor`
   ทะเบียนหุ้นและ ETF ที่ออกเป็นโทเคน ดูข้ามเชนได้ในที่เดียว มี Solana อยู่ในนั้นเยอะ (Tesla xStock, Circle, Securitize) ตอนเช็ค 4 ส.ค. 2026 ทั้งตลาดมีมูลค่ากระจายอยู่ ~$2.28B จาก 3,315 โทเคน ผู้ถือ ~983K แพลตฟอร์มใหญ่สุดคือ Ondo / bStocks / xStocks; ใช้ตอบคำถามที่คนไทยถามบ่อยที่สุดข้อหนึ่งคือซื้อหุ้นสหรัฐบนเชนได้จริงไหมและใครออก — และใช้ cross-check กับตัวเลข tokenized equities ที่ Solana State รายงาน ถ้าสองที่ไม่ตรงแปลว่านิยามการนับต่างกัน ต้องดูก่อนเอาไปอ้าง; เป็นของ vendor ไม่ใช่ตัวเลขทางการ
   <sub>rwa, tokenized-equity, xstocks, cross-chain, registry</sub>
-- [Blockworks — เทียบเชนแบบเคียงข้าง (Spot DEX)](https://blockworks.com/analytics/chain-comparison/chain-comparison-spot-dex) `vendor`
+- [Blockworks — เทียบเชนแบบเคียงข้าง (Spot DEX)](https://blockworks.com/analytics/chain-comparison/chain-comparison-spot-dex) `vendor` `blocked`
   เทียบ 22 L1 กับ 12 L2 ในหน้าเดียว สลับมุมได้ระหว่าง Overview / Financials / Onchain Activity / Staking / Spot DEX / Lending / Vaults — ค่าอยู่ที่เวลาต้องตอบว่าทำไมต้อง Solana ไม่ใช่เชนอื่น การชี้ตัวเลขเทียบกันตรงๆ จากแหล่งที่เป็นกลางน่าเชื่อกว่าเอาตัวเลขฝั่ง Solana มาพูดเอง; Blockworks เป็นพาร์ตเนอร์ข้อมูลที่ solana.com/data อ้างถึงด้วย (Lightspeed) แต่หน้านี้เป็นมุมของ Blockworks เอง ไม่ใช่ของ Foundation
   <sub>comparison, dex-volume, l1, l2, benchmark</sub>
 
@@ -539,7 +539,7 @@
 - [Orca (Whirlpools)](https://www.orca.so/)
   Whirlpools คือ CLMM ของ Orca — SDK @orca-so/whirlpools-sdk ครอบ swap/liquidity/pool management ในตัวเดียว หน้านี้เป็นหน้าฝั่ง LP เอกสารนักพัฒนาอยู่ docs.orca.so เปิดตั้งแต่ 2021 ยังไม่เคยโดน exploit
   <sub>clmm, amm</sub>
-- [Kamino Finance](https://app.kamino.finance/)
+- [Kamino Finance](https://app.kamino.finance/) `blocked`
   lending + vault ที่จุดต่างอยู่ที่ curator — สร้าง isolated market แล้วตั้ง risk parameter/allocation cap เองได้ ไม่ใช่ค่าที่โปรโตคอลกำหนดมาให้ ของฝั่งนักพัฒนาครบกว่าเจ้าอื่นในหมวดนี้: REST API + TS SDK + Rust crate (CPI ได้) + CLI
   <sub>lending, leverage, liquidity</sub>
 - [Drift Protocol](https://www.drift.trade/)
@@ -566,7 +566,7 @@
 - [Harness — trading terminal open-source](https://github.com/GuiBibeau/harness-trade)
   แอปเทรดครบวงจรที่เปิดโค้ด (Apache-2.0): perps ผ่าน Phoenix + spot ผ่าน Jupiter ในบัญชี USDC เดียว มี TP/SL ลากบนชาร์ต, position sizing, journal, ฟีเจอร์ AI (ผู้ใช้ใส่ API key เอง) — ค่าอยู่ที่ได้อ่านโค้ดแอป DeFi ที่ต่อ Phoenix/Jupiter/Privy จริงทั้งระบบ ซึ่งตัวอย่างแบบนี้หายาก ส่วนใหญ่ที่เจอเป็น demo swap หน้าเดียว; stack ไม่เหมือนใครในลิสต์นี้ — SvelteKit + Bun monorepo ไม่ใช่ Next.js; ข้อควรระวัง: open beta ★11 คนทำหลักคนเดียว (589 PR ตั้งแต่ ม.ค. 2026 ยัง active) ใช้เป็นตัวอย่างอ่านโค้ดได้ อย่าถือเป็น reference ที่ผ่านการพิสูจน์ และอย่าแนะนำให้มือใหม่เอาเงินจริงไปลอง
   <sub>trading, perps, phoenix, jupiter, sveltekit, bun, privy, reference-app</sub>
-- [Frontier Traders — โปรแกรม incentive การเทรดของ Foundation](https://www.frontiertraders.com/) `official`
+- [Frontier Traders — โปรแกรม incentive การเทรดของ Foundation](https://www.frontiertraders.com/) `official` `blocked`
   ยืนยันแล้วว่าเป็นของ Foundation จริง ไม่ใช่ของปลอม — ToS ของเว็บระบุเองว่า Solana Foundation เป็น Sponsor ของ onchain markets program ที่รันผ่าน trading.solana.com และ dig แล้วพบว่า trading.solana.com กับ www.frontiertraders.com ชี้ไป Vercel deployment เดียวกันเป๊ะ; แคมเปญเป็นการแข่งเทรด เงินรางวัลก้อนละ $25,000 แบ่งตาม leaderboard สองสาย volume กับ PnL นับเฉพาะกระเป๋าที่สมัครและยืนยันแล้ว ล่าสุดเปิดให้เคลม 31 ก.ค. 2026 หน้าต่าง 30 วัน (micron / sndk / bot) พาร์ตเนอร์ที่โชว์บนหน้าแรกมี Phoenix, Pyth, Helius, Backpack, Ondo, DoubleZero, Axiom, Pump.fun; ข้อควรคิดก่อนกระจายในชุมชน — นี่คือรางวัลจากการเทรด ไม่ใช่จากการสร้าง และ leaderboard แบบ PnL เร่งให้คนกล้าเสี่ยงมากขึ้นโดยธรรมชาติ ต่างจาก bounty หรือ grant ในหมวด funding ที่ยิ่งทำยิ่งได้ทักษะ; ต้องเชื่อมกระเป๋าและยืนยันตัวตนด้วย และ solana.com หน้าหลักที่เช็คแล้วไม่ได้ลิงก์มาที่นี่ คนทั่วไปจึงตรวจสอบความเป็นทางการเองได้ยาก
   <sub>incentive, competition, leaderboard, trading, campaign, verified-wallet</sub>
 - [0x Swap API บน Solana — เปิด open beta](https://0x.org/post/0x-swap-api-on-solana-is-now-in-open-beta) `vendor`
@@ -593,16 +593,16 @@
 - [Anza](https://www.anza.xyz/) `anza`
   บริษัทที่ดูแล core ของ Solana จริง — agave, kit, solana-sdk, pinocchio, mollusk ออกมาจากที่นี่ทั้งหมด; เก็บไว้เพื่อรู้ว่าเวลาข้อมูลขัดกันระหว่าง community กับ Anza ให้ยึด Anza และเพื่อรู้ว่าใครเป็นคนตัดสินใจเรื่อง client จริงๆ ไม่ใช่ Foundation
   <sub>core-dev, org</sub>
-- [Solana Network Upgrades (Alpenglow roadmap)](https://solana.com/news/solana-network-upgrades) `official`
+- [Solana Network Upgrades (Alpenglow roadmap)](https://solana.com/news/solana-network-upgrades) `official` `blocked`
   TowerBFT → Alpenglow เป้า finality 150ms และเลิกใช้ vote transaction — โค้ดเสร็จอยู่ใน Agave 4.2 แล้วแต่ยังไม่เปิดใช้ รอเปิดใน 4.3 ราว ต.ค. 2026 (ยืนยันจากหน้า agave-4-2-release-overview 4 ส.ค. 2026)
   <sub>alpenglow, consensus, roadmap</sub>
-- [100M CU Blocks (SIMD-0286)](https://solana.com/upgrades/100m-cu-blocks) `official`
+- [100M CU Blocks (SIMD-0286)](https://solana.com/upgrades/100m-cu-blocks) `official` `blocked`
   block limit 60M→100M CU ขึ้น mainnet แล้ว epoch 1009 (29 ก.ค. 2026) — dev ทั่วไปไม่ต้องแก้อะไร แต่ที่คนเข้าใจผิดบ่อยคือ per-account write limit ยังเป็น 12M CU เท่าเดิม เพิ่มแค่พื้นที่ขนานไม่ได้ทำให้ tx เดี่ยวเร็วขึ้น; ใช้ตอบคำถามในคอมมูฯ ได้ตรงๆ
   <sub>simd, compute-unit, block-limit, mainnet-live</sub>
-- [Solana Network Upgrades (hub)](https://solana.com/upgrades) `official`
+- [Solana Network Upgrades (hub)](https://solana.com/upgrades) `official` `blocked`
   หน้ารวม upgrade ทุกตัวพร้อมสถานะ (live / under development / เป้าไตรมาส) — จุดตั้งต้นที่ดีกว่าเก็บหน้าย่อยทีละอันเพราะไม่เน่าเวลามีของใหม่ ใช้เช็คก่อนตอบคำถามคอมมูฯ ว่าอะไรขึ้น mainnet แล้วจริง; ส.ค. 2026 มี 10 ตัว — live: 100M CU Blocks, Optimized Token Program, BLS Pubkey+VAT (อันนี้ validator ต้องลงมือ) · Q3 2026: Larger Tx Sizes, Reduced Slot Times · กำลังทำ: Alpenglow, Reduced Rent, XDP, Agave 4.2, New Crypto Schemes
   <sub>roadmap, upgrade, index, status</sub>
-- [Agave 4.2 — รวมสามอย่างที่กระทบ dev มากที่สุดปีนี้](https://solana.com/upgrades/agave-4-2-release-overview) `official`
+- [Agave 4.2 — รวมสามอย่างที่กระทบ dev มากที่สุดปีนี้](https://solana.com/upgrades/agave-4-2-release-overview) `official` `blocked`
   เริ่มเปิด feature บน mainnet 17 ส.ค. 2026 ไม่มี breaking change แต่ของข้างในกระทบวิธีออกแบบแอปจริง สามตัว: (1) SIMD-0437 ลดค่า rent 90% ทยอยผ่าน 5 feature gate — SPL token account จาก ~$0.159 เหลือ ~$0.0159 แปลว่าธุรกิจออกค่าเปิดบัญชีให้ผู้ใช้ทั้งหมดเริ่มเป็นไปได้จริงในเชิงต้นทุน ต่อกับ fee-abstraction/Kora ในหมวด payments ได้พอดี (2) SIMD-0296 transaction v1 ขยายขนาดสูงสุด 1,232 -> 4,096 byte งานที่เคยยัดไม่ลง tx เดียวอย่าง ZK proof หรือ multisig ใหญ่ ทำแบบ atomic ได้แล้ว ต้อง opt-in เอง และ indexer ต้องรองรับ layout ใหม่ (3) SIMD-0525 ลด slot 400ms -> 200ms ทีละ 50ms สี่ครั้ง; Alpenglow โค้ดเสร็จใน 4.2 แล้วแต่ยังไม่เปิด รอ 4.3 ต.ค. 2026
   <sub>agave, rent, transaction-size, slot-time, simd, deadline-aug-2026</sub>
 - [RustConf 2025 — "Blazing-Fast Magic Beans" (Alessandro Decina, Solana)](https://www.youtube.com/watch?v=AqKFBEvwqqg) `official`
@@ -647,7 +647,7 @@
 - [Solana Forum — Governance](https://forum.solana.com/c/gov/11) `official`
   ที่ถกกันก่อนขึ้นเชน เธรดใหญ่ๆ อยู่ที่นี่ (SIMD-0326 Alpenglow 117 reply, priority fee เข้า validator เต็ม 76 reply) — อยากรู้ 'ทำไม' เบื้องหลังโหวตต้องอ่านที่นี่ ไม่ใช่ตัว proposal
   <sub>forum, discussion, pre-chain, simd</sub>
-- [SOL Tokenomics Simulator (จำลองผลของสองข้อเสนอ)](https://solburnrate.xyz/)
+- [SOL Tokenomics Simulator (จำลองผลของสองข้อเสนอ)](https://solburnrate.xyz/) `unverified`
   เครื่องมือเลื่อนสไลเดอร์ดูว่าสองข้อเสนอที่กำลังพิจารณาจะทำอะไรกับอุปทาน SOL — SIMD-0550 เร่งอัตราลดเงินเฟ้อจากปีละ 15% เป็น 30% ทำให้ถึงอัตราปลายทาง 1.5% ใน ~2.8 ปีแทน ~5.7 ปี · SGP-0003/SIMD-0553 เปลี่ยนโครงสร้างค่าธรรมเนียมจนการเผาต่อวันขึ้นจาก ~650 เป็น ~9,000 SOL (13.8 เท่า); ค่าที่แท้จริงคือ **ทำให้ SGP-0003 ที่เก็บไว้ในหมวดนี้อยู่แล้วมีตัวเลขจับต้องได้** แทนที่จะเป็นแค่ข้อความในข้อเสนอ ใช้ตอนอธิบายให้คนในชุมชนเห็นภาพว่าโหวตนี้กระทบอะไร; ข้อควรระวัง — เป็นของ community คนเดียวทำ (@jussy_world) ตัวเลขเป็น **แบบจำลอง ไม่ใช่ข้อเท็จจริง** ข้อมูลตั้งต้นดึงวันที่ 4 ส.ค. 2026 และยังพา SIMD-0550 ที่แคตตาล็อกยังไม่มีเข้ามาให้รู้จักด้วย
   <sub>tokenomics, simulator, simd-0550, sgp-0003, burn, inflation</sub>
 
@@ -659,7 +659,7 @@
 - [Awesome Green Software (Green Software Foundation)](https://github.com/Green-Software-Foundation/awesome-green-software)
   ลิสต์อ้างอิงของ Green Software Foundation (★691 ยัง active ส.ค. 2026) แยกเป็นเครื่องมือวัด/ลดการใช้พลังงาน องค์กร คอร์ส บทความ หนังสือ และงานวิจัย ครอบทั้งฝั่ง AI workload, cloud, source code และเว็บ; **ไม่ใช่ของ Solana** แต่เก็บด้วยเหตุผลเดียวกับที่เก็บสเปค Agent Skills — เป็นมาตรฐานอ้างอิงที่งานฝั่ง Solana ต้องยืนอยู่บนมัน จะพูดเรื่องพลังงานของเชนให้คนนอกวงเชื่อ ต้องใช้วิธีวัดที่วงการนี้ยอมรับ ไม่ใช่คิดเกณฑ์เอง; license เป็น NOASSERTION ต้องดูเงื่อนไขก่อนเอาเนื้อหาไปใช้ต่อ
   <sub>reference, tooling, standard, course, measurement</sub>
-- [ประกาศวัดคาร์บอนแบบเรียลไทม์ (บทความต้นทาง)](https://solana.com/news/announcing-real-time-emissions-measurement-on-the-solana-blockchain) `official`
+- [ประกาศวัดคาร์บอนแบบเรียลไทม์ (บทความต้นทาง)](https://solana.com/news/announcing-real-time-emissions-measurement-on-the-solana-blockchain) `official` `blocked`
   บทความที่อธิบายว่าวัดคาร์บอนยังไง — ฝังซอฟต์แวร์ลงบนโหนดโดยตรงร่วมกับ Trycarbonara ไม่ใช่ประมาณจากข้อมูลบนเชนอย่างเดียว ครอบทั้งพลังงานที่ใช้ การปล่อยของโหนด RPC คาร์บอนของ validator รายตัว และ embodied emission จากการผลิตและขนส่งฮาร์ดแวร์ Solana เคลมว่าเป็นเชนสัญญาอัจฉริยะรายใหญ่รายแรกที่วัดแบบเรียลไทม์; **เก็บตัวบทความไม่ใช่หน้าแท็ก** เพราะหน้าแท็ก energy-use-reports ตอบ 200 แต่ไม่มีโพสต์เรื่องพลังงานเลย (บันทึกไว้ใน rejected.yml แล้ว) — ตัวนี้คือที่ที่วิธีวัดถูกอธิบายไว้จริงและใช้อ้างอิงได้
   <sub>carbon, emission, trycarbonara, announcement, methodology</sub>
 - [Cambridge CBNSI — วิธีวัดพลังงานเชนที่อ้างอิงได้ (ไม่ครอบ Solana)](https://ccaf.io/cbnsi/ethereum)
@@ -686,7 +686,7 @@
 - [Superteam Talent (หางาน)](https://talent.superteam.fun/)
   ที่หางานสาย Solana แบบสร้างโปรไฟล์ครั้งเดียวแล้วถูกจับคู่กับหลายทีมในเครือข่าย — ต่างจากบอร์ดงานทั่วไปตรงมีฝั่งบริษัทที่จ่ายเงินหาคนอยู่จริง; ใช้เป็นปลายทางที่จับต้องได้เวลามีคนในชุมชนถามว่าเรียนจบแล้วไปไหนต่อ คู่กับ open application ของ Foundation ที่เก็บไว้ในหมวดเดียวกัน
   <sub>jobs</sub>
-- [Superteam × Solana Hackathon Hub](https://superteam.fun/hackathon)
+- [Superteam × Solana Hackathon Hub](https://superteam.fun/hackathon) `unverified`
   หน้ารวมทรัพยากรสำหรับแฮกกาธอน Frontier โดยเฉพาะ — ต่างจากหน้าของ Colosseum ตรงนี้เป็นมุม Superteam ที่รวมของช่วยคิดไอเดียและหาทีม เหมาะส่งให้คนที่อยากลงแต่ยังไม่มีโจทย์ ส่วนกติกาและการส่งงานจริงอยู่ฝั่ง Colosseum
   <sub>hackathon, hub</sub>
 - [Solana Foundation Grants](https://solana.org/grants) `official`
@@ -713,7 +713,7 @@
 - [Solana Mobile Builder Grants](https://solanamobile.com/grants) `vendor`
   ทุนสำหรับงานสาย mobile ที่ต่อกับ Solana Mobile Stack — หน้าระบุเกณฑ์การสมัครไว้ชัด และรับทั้ง dApp, tooling, เนื้อหา และงานวิจัยที่ดันระบบนิเวศมือถือ ไม่ใช่แค่โค้ด; สำคัญกับไทยเพราะเป็นสายที่แคตตาล็อกบางที่สุดและมีคู่แข่งน้อยกว่าสาย DeFi มาก แต่ต้องพิสูจน์ก่อนว่ามีคนในชุมชนทำ mobile ได้จริงกี่คน (สมมติฐานที่ค้างใน OPPORTUNITIES Tier 3)
   <sub>grant, mobile, dapp-store, sms</sub>
-- [Solana Hackathon (หน้าทางการ)](https://solana.com/hackathon) `official`
+- [Solana Hackathon (หน้าทางการ)](https://solana.com/hackathon) `official` `blocked`
   หน้าทางการที่รวมแฮกกาธอนทุกรอบ มีรายชื่อผู้ชนะและสปอนเซอร์ย้อนหลัง — ค่าที่แท้จริงคือใช้ไล่ดูว่าโปรเจกต์แบบไหนชนะจริง ก่อนจะโค้ชทีมไทยว่าควรทำอะไร ซึ่งมีน้ำหนักกว่าเดาจากกติกา; ตัวสมัครและกติกาจริงอยู่ที่ Colosseum หน้านี้เป็นชั้นแนะนำ
   <sub>hackathon, colosseum, index, winners</sub>
 - [MagicBlock RFPs — 12 โจทย์ที่เขาอยากให้มีคนสร้าง](https://build.magicblock.app/rfps) `vendor`
